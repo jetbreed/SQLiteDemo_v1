@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SQLiteDemo_v1</string>
+    <string name="duration">30</string>
+    <string name="year">2026</string>
+    <string name="movie_name">Passion of CHRIST</string>
+    <string name="movie_review">MOVIE REVIEW</string>
+    <string name="add">ADD</string>
+    <string name="course_videos">COURSE VIDEOS</string>
+    <string name="python_movie">Python Movie</string>
+    <string name="react_movie">React Movie</string>
+    <string name="mssql_movie">MSSQL Movie</string>
+    <string name="java_movie">Java Movie</string>
+    <string name="gender">GENDER</string>
+    <string name="female">Female</string>
+    <string name="male">Male</string>
+    <string name="save">SAVE</string>
+</resources>
